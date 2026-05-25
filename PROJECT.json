@@ -1,0 +1,4 @@
+{
+  "name": "inbox-sheet-sync",
+  "description": "Gmail-to-Google-Sheets pipeline skeleton for extracting leads and structured inbox events."
+}
